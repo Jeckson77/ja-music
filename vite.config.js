@@ -17,7 +17,7 @@ export default defineConfig({
     name: 'preserve-existing-demo-assets',
     closeBundle() {
       mkdirSync('dist', { recursive: true });
-      for (const file of ['ja_music_dual_demo.html', 'ja_music_logo.png']) {
+      for (const file of ['ja_music_dual_demo.html', 'ja_music_web_logo.jpg']) {
         const source = file === 'ja_music_dual_demo.html' && existsSync(join('public', file)) ? join('public', file) : file;
         if (existsSync(source)) copyFileSync(source, join('dist', file));
       }
